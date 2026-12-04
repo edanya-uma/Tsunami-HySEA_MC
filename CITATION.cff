@@ -1,0 +1,159 @@
+cff-version: 1.2.0
+title: Tsunami-HySEA Monte Carlo Edition
+message: >-
+  If you use Tsunami-HySEA Monte Carlo Edition, please cite it as below.
+type: software
+authors:
+  - name: EDANYA Research Group
+    email: edanya@uma.es
+    affiliation: Universidad de Málaga
+    website: 'https://www.uma.es/edanya'
+repository-code: 'https://github.com/edanya-uma/Tsunami-HySEA_MC'
+url: 'https://edanya.uma.es/hysea/'
+abstract: >-
+  HySEA (Hyperbolic Systems and Efficient Algorithms) is a
+  high-performance package developed by the EDANYA group at
+  the University of Málaga, Spain, for the simulation of
+  geophysical flows.
+
+  Tsunami-HySEA Monte Carlo Edition is a module of HySEA that
+  runs large ensembles of independent tsunami simulations
+  (one simulation per MPI process and GPU) with nested meshes,
+  for applications such as probabilistic tsunami hazard
+  analysis, uncertainty quantification and tsunami early
+  warning databases.
+keywords:
+  - tsunami modeling
+  - Monte Carlo simulation
+  - probabilistic tsunami hazard analysis
+  - ensemble simulations
+  - shallow water
+  - hyperbolic equations
+  - finite volume methods
+  - multi GPU
+  - CUDA
+  - nested grids
+  - Okada
+  - geophysical flows
+  - inundation maps
+license: PolyForm-Noncommercial-1.0.0
+version: 3.8.1
+date-released: 2026-12-04
+references:
+  - type: article
+    title: >-
+      Efficient GPU implementation of a two waves TVD-WAF method for the
+      two-dimensional one layer shallow water system on structured meshes
+    authors:
+      - family-names: de la Asunción
+        given-names: Marc
+      - family-names: Castro
+        given-names: Manuel J.
+      - family-names: Fernández-Nieto
+        given-names: E. D.
+      - family-names: Mantas
+        given-names: José M.
+      - family-names: Ortega Acosta
+        given-names: Sergio
+      - family-names: González-Vida
+        given-names: José Manuel
+    journal: Computers & Fluids
+    volume: 80
+    start: 441
+    end: 452
+    year: 2013
+    doi: 10.1016/j.compfluid.2012.01.012
+  - type: article
+    title: >-
+      A Class of Computationally Fast First Order Finite Volume Solvers:
+      PVM Methods
+    authors:
+      - family-names: Castro Díaz
+        given-names: Manuel J.
+      - family-names: Fernández-Nieto
+        given-names: E. D.
+    journal: SIAM Journal on Scientific Computing
+    volume: 34
+    issue: 4
+    start: A2173
+    end: A2196
+    year: 2012
+    doi: 10.1137/100795280
+  - type: article
+    title: >-
+      Performance Benchmarking of Tsunami-HySEA Model for NTHMP's
+      Inundation Mapping Activities
+    authors:
+      - family-names: Macías
+        given-names: Jorge
+      - family-names: Castro
+        given-names: Manuel J.
+      - family-names: Ortega
+        given-names: Sergio
+      - family-names: Escalante
+        given-names: Cipriano
+      - family-names: González-Vida
+        given-names: José Manuel
+    journal: Pure and Applied Geophysics
+    volume: 174
+    start: 3147
+    end: 3183
+    year: 2017
+    doi: 10.1007/s00024-017-1583-1
+  - type: article
+    title: >-
+      Performance assessment of the Tsunami-HySEA model for NTHMP tsunami
+      currents benchmarking. Laboratory data
+    authors:
+      - family-names: Macías
+        given-names: Jorge
+      - family-names: Castro
+        given-names: Manuel J.
+      - family-names: Escalante
+        given-names: Cipriano
+    journal: Coastal Engineering
+    volume: 158
+    start: 103667
+    year: 2020
+    doi: 10.1016/j.coastaleng.2020.103667
+  - type: article
+    title: >-
+      Performance assessment of Tsunami-HySEA model for NTHMP tsunami
+      currents benchmarking. Field cases
+    authors:
+      - family-names: Macías
+        given-names: Jorge
+      - family-names: Castro
+        given-names: Manuel J.
+      - family-names: Ortega
+        given-names: Sergio
+      - family-names: González-Vida
+        given-names: José Manuel
+    journal: Ocean Modelling
+    volume: 152
+    start: 101645
+    year: 2020
+    doi: 10.1016/j.ocemod.2020.101645
+  - type: article
+    title: >-
+      Probabilistic Tsunami Hazard Analysis: High Performance Computing for
+      Massive Scale Inundation Simulations
+    authors:
+      - family-names: Gibbons
+        given-names: Steven J.
+      - family-names: Lorito
+        given-names: Stefano
+      - family-names: Macías
+        given-names: Jorge
+      - family-names: Løvholt
+        given-names: Finn
+      - family-names: Selva
+        given-names: Jacopo
+      - family-names: Volpe
+        given-names: Manuela
+      - name: et al.
+    journal: Frontiers in Earth Science
+    volume: 8
+    start: 591549
+    year: 2020
+    doi: 10.3389/feart.2020.591549

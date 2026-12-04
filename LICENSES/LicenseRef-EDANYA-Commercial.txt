@@ -1,0 +1,11 @@
+EDANYA Commercial License
+
+This software is also offered by the Universidad de Málaga (Spain), through its
+EDANYA Research Group, under individually negotiated commercial license
+agreements.
+
+The terms of each commercial license are those set out in the written agreement
+signed between the Universidad de Málaga and the licensee. This file does not
+grant any license by itself.
+
+To request a commercial license, contact: edanya@uma.es

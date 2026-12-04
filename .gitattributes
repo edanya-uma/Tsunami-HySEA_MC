@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.cu text
+*.cuh text
+*.cxx text
+*.hxx text
+*.cmake text
